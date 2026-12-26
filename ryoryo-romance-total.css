@@ -3,7 +3,7 @@
 :root{
  --r-paper:#fbf8f1;--r-white:#fffefa;--r-cream:#f2ecdf;--r-cream2:#e9e0cf;
  --r-ink:#292b27;--r-body:#4b4b43;--r-muted:#77766b;--r-line:#d9cdb6;
- --r-red:#7d3441;--r-red2:#a65d68;--r-green:#3e5b50;--r-green2:#6c8978;
+ --r-red:#7d3441;--r-red2:#a65d68;--r-green:#874653;--r-green2:#b87983;
  --r-gold:#a9874f;--r-gold2:#d3bc8c;--r-shadow:0 14px 38px rgba(69,57,38,.07);
  --r-serif:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;
  --r-sans:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
@@ -308,3 +308,26 @@ button{border-radius:0!important}
  .god-panel{grid-template-columns:1fr!important}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* 玲瓏浪漫・薔薇と真珠の配色（緑系を使用しない） */
+:root{--r-paper:#fffaf7;--r-white:#fffefd;--r-cream:#f7edf0;--r-cream2:#eedde2;--r-ink:#30272a;--r-body:#51464a;--r-muted:#786b6d;--r-line:#e3cbd0;--r-red:#843c4b;--r-red2:#b66e7c;--r-green:#874653;--r-green2:#b87983;--r-gold:#a98758;--r-gold2:#ddc69d}
+a:hover{color:#843c4b!important}
+.shiki-v4-nav a,.site-header nav a,.agency-network a,.government-utility nav a,.portal-rail .rail-nav a,.hero-actions a,.hero .kicker,.hero h1 em,.document-meta dd,.portal-rail .rail-title,.official-department-intro strong,.org-grid article>strong,.shiki-department-registry>article>strong,.security-leadership strong{color:#874653!important}
+.shiki-v4-motto{background:linear-gradient(100deg,#f4e8ec,#fffdfb 50%,#f3e6e9)!important}
+.site-header .brand,.menu-toggle{color:#874653!important}
+.agency-network{background:#f1e5e8!important}
+.agency-network a[aria-current=page]{background:#874653!important;border-color:#874653!important;color:#fff!important}
+.government-utility,.portal-rail{background:#f7edf0!important}
+.hero{background:linear-gradient(112deg,#f5e8eb 0%,#fffdfb 48%,#f1e5e8 100%)!important}
+.hero-watermark{color:rgba(135,70,83,.07)!important}
+.hero .kicker,.hero h1 em{color:#874653!important}
+.hero-actions a{color:#874653!important}
+.hero-actions a:hover{background:#874653!important}
+.section:nth-of-type(even){background:rgba(247,237,240,.58)!important}
+.org-node.chief{background:#874653!important;border-color:#c5a36d!important}
+.org-grid article .org-season-jp{color:#874653!important}
+.security-leadership{background:#f7edf0!important}
+footer,.site-footer{background:#f4e8eb!important}
+.law-banner{background:#874653!important}
+.portal-registry .registry-status{color:#874653!important}
