@@ -432,3 +432,78 @@ html body #global-nav a[aria-current=page]{
   color:#8b414b!important;
   background:#f3eeea!important;
 }
+
+
+/* 最終補正：題字欄（shiki-v4-masthead）は旧テーマの濃色指定が残っていたため個別に解除 */
+html body[data-shiki-page="index"] .shiki-v4-masthead,
+html body[data-shiki-page="index"] .shiki-v4-masthead .inner{
+  background:#fbfaf6!important;
+  background-color:#fbfaf6!important;
+  background-image:none!important;
+  color:#343d39!important;
+  border-color:#d9d5c9!important;
+  box-shadow:none!important;
+}
+html body[data-shiki-page="index"] .shiki-v4-masthead:before,
+html body[data-shiki-page="index"] .shiki-v4-masthead:after{
+  background:none!important;
+  background-image:none!important;
+  box-shadow:none!important;
+  border-color:rgba(180,154,103,.38)!important;
+  color:rgba(139,65,75,.12)!important;
+  opacity:1!important;
+}
+html body[data-shiki-page="index"] .shiki-v4-masthead *,
+html body[data-shiki-page="index"] .shiki-v4-masthead .inner *{
+  color:#46534c!important;
+  text-shadow:none!important;
+}
+html body[data-shiki-page="index"] .shiki-v4-masthead .shiki-v4-kicker,
+html body[data-shiki-page="index"] .shiki-v4-masthead .shiki-v4-date strong{
+  color:#8b414b!important;
+}
+html body[data-shiki-page="index"] .shiki-v4-masthead .shiki-v4-title span{
+  color:#8b414b!important;
+}
+html body[data-shiki-page="index"] .shiki-v4-nav,
+html body[data-shiki-page="index"] .shiki-v4-nav .inner{
+  background:#f2eee5!important;
+  background-color:#f2eee5!important;
+  background-image:none!important;
+  color:#46534c!important;
+  border-color:#d9d5c9!important;
+  box-shadow:none!important;
+}
+html body[data-shiki-page="index"] .shiki-v4-nav:before,
+html body[data-shiki-page="index"] .shiki-v4-nav:after{
+  background:none!important;
+  background-image:none!important;
+}
+html body[data-shiki-page="index"] .shiki-v4-nav a,
+html body[data-shiki-page="index"] .shiki-v4-nav a small{
+  background:transparent!important;
+  background-image:none!important;
+  color:#46534c!important;
+  border-color:#d9d5c9!important;
+  text-shadow:none!important;
+}
+html body[data-shiki-page="index"] .shiki-v4-nav a:hover,
+html body[data-shiki-page="index"] .shiki-v4-nav a:focus-visible{
+  background:#e9e4d9!important;
+  color:#8b414b!important;
+}
+html body[data-shiki-page="index"] .shiki-v4-motto,
+html body[data-shiki-page="index"] .shiki-v4-motto .paper,
+html body[data-shiki-page="index"] .shiki-v4-motto .principle{
+  background:#f7f5ef!important;
+  background-color:#f7f5ef!important;
+  background-image:none!important;
+  color:#46534c!important;
+  border-color:#d9d5c9!important;
+  box-shadow:none!important;
+}
+html body[data-shiki-page="index"] .shiki-v4-motto h2,
+html body[data-shiki-page="index"] .shiki-v4-motto h2 span{
+  color:#8b414b!important;
+  text-shadow:none!important;
+}
