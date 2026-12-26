@@ -349,3 +349,86 @@ html body .section:before{opacity:.45!important}
 @media(prefers-reduced-motion:reduce){
   html body *,html body *:before,html body *:after{transition:none!important;animation:none!important}
 }
+
+/* ヘッダー最終調整：既存の帝國政府帯・題字欄・行政索引の旧色指定を明示的に解除 */
+html body header.imperial-header,
+html body .imperial-header,
+html body .imperial-header-inner{
+  background:#f1eee5!important;
+  background-color:#f1eee5!important;
+  background-image:none!important;
+  color:#46534c!important;
+  border-bottom:1px solid #d5cdbd!important;
+  box-shadow:none!important;
+}
+html body .imperial-header *,
+html body .imperial-header-inner *{
+  color:#536158!important;
+  text-shadow:none!important;
+}
+html body .imperial-header a,
+html body .imperial-header .current,
+html body .imperial-header-inner a{
+  color:#80515a!important;
+  background:transparent!important;
+  border-color:#d5cdbd!important;
+}
+html body .imperial-header a:hover,
+html body .imperial-header .current{
+  color:#8b414b!important;
+  background:#e9e4d9!important;
+}
+html body header.site-header,
+html body .site-header{
+  background:#fffefa!important;
+  background-color:#fffefa!important;
+  background-image:none!important;
+  color:#343d39!important;
+  border:0!important;
+  border-bottom:1px solid #d9d5c9!important;
+  box-shadow:0 3px 16px rgba(58,62,54,.055)!important;
+}
+html body .site-header:before,
+html body .site-header:after{
+  background:#b49a67!important;
+  opacity:.28!important;
+}
+html body .site-header .brand,
+html body .site-header .brand strong,
+html body .site-header .brand small,
+html body .site-header .brand:after{
+  color:#52665c!important;
+  text-shadow:none!important;
+}
+html body .site-header .brand-mark{
+  background:#f7f3e9!important;
+  background-image:none!important;
+  color:#8b414b!important;
+  border:1px solid #b49a67!important;
+  outline:0!important;
+  box-shadow:none!important;
+}
+html body .site-header .brand-mark:before,
+html body .site-header .brand-mark:after{
+  color:#a58d6a!important;
+  border-color:#b49a67!important;
+  background:transparent!important;
+}
+html body #global-nav,
+html body #global-nav:before{
+  background:transparent!important;
+  background-image:none!important;
+  color:#68716b!important;
+}
+html body #global-nav a,
+html body #global-nav a:visited{
+  color:#46534c!important;
+  background:transparent!important;
+  border-color:#d9d5c9!important;
+  text-shadow:none!important;
+}
+html body #global-nav a:hover,
+html body #global-nav a[aria-current=page]{
+  color:#8b414b!important;
+  background:#f3eeea!important;
+}
