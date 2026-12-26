@@ -1,0 +1,351 @@
+/* 彼岸奇譚の世界観に寄せた、明るい帝國公報・四季廳デザイン
+   基調：白磁・和紙・淡い四季色。臙脂と古金は印章・罫線などのアクセントに限定。
+   既存のレイアウト・機能は変更せず、配色と可読性のみを整える。 */
+:root{
+  --hk-paper:#fbfaf6!important;
+  --hk-paper-2:#f4f1e9!important;
+  --hk-white:#fffefa!important;
+  --hk-ink:#343d39!important;
+  --hk-muted:#68716b!important;
+  --hk-line:#d9d5c9!important;
+  --hk-crimson:#8b414b!important;
+  --hk-gold:#b49a67!important;
+  --hk-spring:#d99aa4!important;
+  --hk-summer:#83a99b!important;
+  --hk-autumn:#c58a5b!important;
+  --hk-winter:#91aebd!important;
+}
+html,body{
+  background:var(--hk-paper)!important;
+  background-image:none!important;
+  color:var(--hk-ink)!important;
+}
+body:before,body:after{
+  background-image:none!important;
+  opacity:.025!important;
+  box-shadow:none!important;
+  border-color:rgba(180,154,103,.22)!important;
+}
+html body .imperial-header,
+html body .site-header,
+html body #global-nav,
+html body .shiki-v4-nav{
+  background:#fffefa!important;
+  background-image:none!important;
+  color:var(--hk-ink)!important;
+  border-color:var(--hk-line)!important;
+  box-shadow:0 3px 16px rgba(58,62,54,.055)!important;
+}
+html body .imperial-header a,
+html body .site-header a,
+html body #global-nav a,
+html body .shiki-v4-nav a,
+html body .brand,
+html body .brand strong{
+  color:#46534c!important;
+  text-shadow:none!important;
+}
+html body .imperial-header .current,
+html body #global-nav a.current,
+html body #global-nav a[aria-current=page]{
+  color:var(--hk-crimson)!important;
+  background:#f5e9e8!important;
+}
+html body .brand-mark{
+  color:var(--hk-crimson)!important;
+  border-color:var(--hk-gold)!important;
+  background:#fffefa!important;
+  box-shadow:none!important;
+}
+html body .law-banner,
+html body .government-utility,
+html body .agency-network,
+html body .portal-registry,
+html body .shiki-v4-motto{
+  background:#f2eee5!important;
+  background-image:none!important;
+  color:var(--hk-ink)!important;
+  border-color:var(--hk-line)!important;
+  box-shadow:none!important;
+}
+html body .law-banner *,
+html body .government-utility *,
+html body .agency-network *,
+html body .portal-registry *{
+  text-shadow:none!important;
+}
+html body .law-banner a,
+html body .agency-network a[aria-current=page],
+html body .government-utility nav a{
+  background:#fffefa!important;
+  background-image:none!important;
+  color:var(--hk-crimson)!important;
+  border:1px solid #d7c7aa!important;
+}
+html body .hero{
+  background:linear-gradient(118deg,#f4e9e8 0%,#fffefa 52%,#eaf1ec 100%)!important;
+  color:var(--hk-ink)!important;
+  border-color:#d8cbb8!important;
+  box-shadow:none!important;
+}
+html body .hero:before,
+html body .hero:after{
+  border-color:rgba(180,154,103,.38)!important;
+  background-image:none!important;
+}
+html body .hero h1,
+html body .hero h2,
+html body .hero .kicker,
+html body .hero-lead,
+html body .hero p,
+html body .hero .vertical-label,
+html body .hero .hero-rule{
+  color:#48534c!important;
+  text-shadow:none!important;
+}
+html body .hero h1 em,
+html body .hero .kicker{color:var(--hk-crimson)!important}
+html body .hero .hero-rule i{background:var(--hk-gold)!important}
+html body .hero-watermark{color:rgba(139,65,75,.075)!important;opacity:1!important}
+html body main,
+html body .shiki-portal,
+html body .portal-shell,
+html body .portal-body{
+  background:var(--hk-white)!important;
+  background-image:none!important;
+  color:var(--hk-ink)!important;
+  box-shadow:0 0 0 1px rgba(95,91,77,.09),0 12px 34px rgba(70,65,52,.055)!important;
+}
+html body .portal-rail{
+  background:#f2eee8!important;
+  background-image:none!important;
+  color:#48534c!important;
+  border-color:var(--hk-line)!important;
+  box-shadow:none!important;
+}
+html body .portal-rail a,
+html body .portal-rail .rail-title,
+html body .portal-rail .rail-index{color:var(--hk-crimson)!important}
+html body .portal-document-head,
+html body .portal-file-tabs,
+html body .person-search-section,
+html body .person-search-section form{
+  background:#fffefa!important;
+  background-image:none!important;
+  color:var(--hk-ink)!important;
+  border-color:var(--hk-line)!important;
+  box-shadow:none!important;
+}
+html body .news-section,
+html body .about-section,
+html body .gods-section,
+html body .guards-section,
+html body .duties-section,
+html body .contact-section,
+html body .national-context,
+html body .imperial-service-deck,
+html body .imperial-knowledge-arc,
+html body .home-astrarium,
+html body .season-status,
+html body .departments-section,
+html body #departments,
+html body .shiki-credo,
+html body .arg-teaser{
+  background:#f8f6f0!important;
+  background-image:none!important;
+  color:var(--hk-ink)!important;
+  border-color:var(--hk-line)!important;
+  box-shadow:none!important;
+}
+html body .section:nth-of-type(even),
+html body .portal-body>.about-section,
+html body .portal-body>.gods-section,
+html body .portal-body>.guards-section,
+html body .portal-body>.duties-section,
+html body .portal-body>.contact-section{
+  background:#f5f3ed!important;
+  background-image:none!important;
+}
+html body .departments-section .section-title h2,
+html body .guards-section .section-title h2,
+html body .shiki-credo h2,
+html body .arg-teaser h2,
+html body .section-title h2,
+html body .section-title,
+html body .section-title small,
+html body .isd-heading h2,
+html body .ia-heading h2,
+html body .home-astrarium-heading h2,
+html body .national-context-heading h2{
+  color:#59665e!important;
+  text-shadow:none!important;
+}
+html body .section-title>span,
+html body .section-title p,
+html body .section-title small{color:var(--hk-crimson)!important}
+html body .org-chart,
+html body .org-grid,
+html body .department-grid,
+html body .about-grid,
+html body .duty-grid,
+html body .admin-index-grid{
+  background:transparent!important;
+  background-image:none!important;
+  box-shadow:none!important;
+}
+html body .org-grid article,
+html body .department-grid article,
+html body .about-grid article,
+html body .duty-grid article,
+html body .admin-index-grid article,
+html body .god-panel,
+html body .isd-card,
+html body .ia-node,
+html body .home-astrarium-detail,
+html body .security-teaser,
+html body .mission-card{
+  background:#fffefa!important;
+  background-image:none!important;
+  color:var(--hk-ink)!important;
+  border:1px solid var(--hk-line)!important;
+  box-shadow:0 4px 14px rgba(65,63,52,.045)!important;
+}
+html body .org-grid article strong,
+html body .department-grid article strong,
+html body .org-grid article h3,
+html body .department-grid article h3,
+html body .god-panel h3,
+html body .isd-card strong,
+html body .ia-node strong,
+html body .duty-grid h3{
+  color:#52665c!important;
+  text-shadow:none!important;
+}
+html body .org-grid article p,
+html body .department-grid article p,
+html body .org-grid article small,
+html body .department-grid article small,
+html body .god-panel p,
+html body .god-panel dd,
+html body .isd-card p,
+html body .ia-node span,
+html body .duty-grid p{
+  color:#58615b!important;
+  text-shadow:none!important;
+}
+html body .org-node.chief,
+html body .ia-core,
+html body .home-astrarium-center{
+  background:#e9e1d4!important;
+  background-image:none!important;
+  color:#713e43!important;
+  border:1px solid var(--hk-gold)!important;
+  box-shadow:none!important;
+}
+html body .org-node.chief *,
+html body .ia-core *,
+html body .home-astrarium-center *{color:#713e43!important}
+html body .org-node.deputy{
+  background:#f7eceb!important;
+  background-image:none!important;
+  color:#713e43!important;
+}
+html body .god-tabs,
+html body .god-tab{
+  background:#f1eee7!important;
+  background-image:none!important;
+  color:#4f5c55!important;
+  border-color:var(--hk-line)!important;
+  box-shadow:none!important;
+}
+html body .god-tab.active,
+html body .god-tab.active.spring,
+html body .god-tab.active.summer,
+html body .god-tab.active.autumn,
+html body .god-tab.active.winter{
+  background:#e8e0d3!important;
+  background-image:none!important;
+  color:#713e43!important;
+  border-color:var(--hk-gold)!important;
+}
+html body #panel-spring,
+html body #panel-summer,
+html body #panel-autumn,
+html body #panel-winter{
+  background:#fffefa!important;
+  background-image:none!important;
+  color:var(--hk-ink)!important;
+}
+html body .season-spring{--season-accent:var(--hk-spring)!important}
+html body .season-summer{--season-accent:var(--hk-summer)!important}
+html body .season-autumn{--season-accent:var(--hk-autumn)!important}
+html body .season-winter{--season-accent:var(--hk-winter)!important}
+html body .org-grid article.season-spring,
+html body .org-grid article.season-summer,
+html body .org-grid article.season-autumn,
+html body .org-grid article.season-winter{
+  background:#fffefa!important;
+  background-image:none!important;
+  color:var(--hk-ink)!important;
+  border-top:3px solid var(--season-accent)!important;
+}
+html body .season-kanji{color:#a58d6a!important;opacity:.22!important}
+html body .status-light,
+html body .season-status .status-light{
+  background:#fffefa!important;
+  background-image:none!important;
+  color:#58615b!important;
+  border-color:var(--hk-line)!important;
+}
+html body .status-light b{color:#52665c!important}
+html body .shiki-credo,
+html body .arg-teaser{
+  padding-block:64px!important;
+  background:#eee9df!important;
+  background-image:none!important;
+  color:#4a554e!important;
+  border-block:1px solid var(--hk-line)!important;
+}
+html body .shiki-credo *,
+html body .arg-teaser *{color:#4a554e!important;text-shadow:none!important}
+html body .shiki-credo strong,
+html body .arg-teaser-mark{color:var(--hk-crimson)!important}
+html body .site-footer,
+html body footer{
+  background:#eeeae1!important;
+  background-image:none!important;
+  color:#59615b!important;
+  border-color:var(--hk-line)!important;
+  box-shadow:none!important;
+}
+html body .site-footer *,
+html body footer *{color:#59615b!important;text-shadow:none!important}
+html body .site-footer a,
+html body footer a,
+html body .site-footer strong{color:var(--hk-crimson)!important}
+html body button,
+html body #person-search-button,
+html body #shiki-admin-submit{
+  background:#e9e1d5!important;
+  background-image:none!important;
+  color:#713e43!important;
+  border:1px solid #c8b28c!important;
+  box-shadow:none!important;
+}
+html body input,
+html body select,
+html body textarea{
+  background:#fffefa!important;
+  color:var(--hk-ink)!important;
+  border-color:#cfc9bb!important;
+}
+html body a{color:#8b414b!important}
+html body a:hover{color:#a45f68!important}
+html body .section:before{opacity:.45!important}
+@media(max-width:760px){
+  html body .hero{background:linear-gradient(145deg,#f4e9e8,#fffefa 62%,#eaf1ec)!important}
+  html body .portal-rail{background:#f2eee8!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html body *,html body *:before,html body *:after{transition:none!important;animation:none!important}
+}
