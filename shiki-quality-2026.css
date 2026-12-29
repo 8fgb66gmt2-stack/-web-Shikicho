@@ -693,3 +693,273 @@ html body[data-shiki-page="index"] .status-light b {
     min-height: 44px !important;
   }
 }
+
+
+/* =========================================================
+   玲瓏浪漫・重複整理と可読性の再調整
+   既存の調査・検索・各種操作スクリプトには触れない。
+========================================================= */
+
+/* 二重になっていた理念帯と、上部の重複した文書見出しを整理。 */
+html body[data-shiki-page="index"] .shiki-v4-motto,
+html body[data-shiki-page="index"] .portal-registry,
+html body[data-shiki-page="index"] .portal-document-head,
+html body[data-shiki-page="index"] .site-footer {
+  display: none !important;
+}
+
+/* 四季廳名は主ヘッダーに集約。上の帯は検索と時代表示だけにする。 */
+html body[data-shiki-page="index"] .shiki-v4-masthead {
+  background: #f1eadf !important;
+  background-color: #f1eadf !important;
+  background-image: none !important;
+  border-bottom: 1px solid #a98c5d !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-masthead .inner {
+  min-height: 48px !important;
+  max-width: 1380px !important;
+  padding: 6px 28px !important;
+  gap: 14px !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-masthead .inner > div:first-child {
+  display: none !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-masthead .shiki-v4-date {
+  color: #40372f !important;
+  font-size: 11px !important;
+  line-height: 1.55 !important;
+  text-align: right !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-masthead .shiki-v4-date strong {
+  color: #762e39 !important;
+  font-weight: 700 !important;
+}
+html body[data-shiki-page="index"] .ip-search-launch {
+  min-height: 38px !important;
+  margin: 0 !important;
+  padding: 8px 13px !important;
+  border: 1px solid #762e39 !important;
+  border-radius: 2px !important;
+  background: #762e39 !important;
+  color: #fffaf2 !important;
+  box-shadow: none !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+}
+html body[data-shiki-page="index"] .ip-search-launch kbd {
+  border-color: rgba(255,250,242,.65) !important;
+  color: #fffaf2 !important;
+}
+html body[data-shiki-page="index"] .ip-search-launch:hover {
+  background: #5f202c !important;
+  border-color: #5f202c !important;
+  color: #fffaf2 !important;
+}
+
+/* 主ナビゲーションは一つに。ロゴのリンクは春月との調査記録への入口として残す。 */
+html body[data-shiki-page="index"] .site-header {
+  background: #fffdf8 !important;
+  border-bottom: 2px solid #a98c5d !important;
+  box-shadow: 0 4px 12px rgba(45,35,25,.06) !important;
+}
+html body[data-shiki-page="index"] .site-header .brand strong {
+  color: #762e39 !important;
+  font-weight: 700 !important;
+}
+html body[data-shiki-page="index"] .site-header .brand small {
+  color: #51473e !important;
+}
+html body[data-shiki-page="index"] #global-nav a {
+  color: #302922 !important;
+  font-weight: 600 !important;
+  border-color: #d0c1a5 !important;
+  text-shadow: none !important;
+}
+html body[data-shiki-page="index"] #global-nav a:hover,
+html body[data-shiki-page="index"] #global-nav a:focus-visible {
+  color: #762e39 !important;
+  background: #f1e6e1 !important;
+  border-color: #a98c5d !important;
+}
+html body[data-shiki-page="index"] .menu-toggle {
+  color: #762e39 !important;
+  background: #fffdf8 !important;
+  border: 1px solid #98794e !important;
+  font-weight: 700 !important;
+}
+
+/* ひとつの主ボタンだけ残し、上部ナビと同じ「官報を見る」導線の重複を避ける。 */
+html body[data-shiki-page="index"] .hero-actions a:first-child {
+  display: none !important;
+}
+html body[data-shiki-page="index"] .hero-actions a:last-child {
+  min-height: 46px !important;
+  padding: 11px 18px !important;
+  background: #762e39 !important;
+  border: 1px solid #762e39 !important;
+  color: #fffaf2 !important;
+  font-weight: 700 !important;
+  box-shadow: 0 2px 5px rgba(65,30,35,.12) !important;
+}
+html body[data-shiki-page="index"] .hero-actions a:last-child:hover {
+  background: #5f202c !important;
+  border-color: #5f202c !important;
+  color: #fffaf2 !important;
+}
+
+/* 本文・補助文字の色を濃くして、淡い紙面の上でも読み取りやすくする。 */
+html body[data-shiki-page="index"] {
+  color: #302922 !important;
+  background: #f7f2e8 !important;
+}
+html body[data-shiki-page="index"] .portal-body,
+html body[data-shiki-page="index"] .portal-body p,
+html body[data-shiki-page="index"] .portal-body li,
+html body[data-shiki-page="index"] .portal-body dd,
+html body[data-shiki-page="index"] .portal-body dt,
+html body[data-shiki-page="index"] .portal-body small,
+html body[data-shiki-page="index"] .portal-body time {
+  color: #383129 !important;
+}
+html body[data-shiki-page="index"] .hero h1 {
+  color: #29231f !important;
+  text-shadow: none !important;
+}
+html body[data-shiki-page="index"] .hero h1 em {
+  color: #762e39 !important;
+}
+html body[data-shiki-page="index"] .hero .kicker,
+html body[data-shiki-page="index"] .hero-rule,
+html body[data-shiki-page="index"] .section-title p,
+html body[data-shiki-page="index"] .section-title > span,
+html body[data-shiki-page="index"] .section-kicker,
+html body[data-shiki-page="index"] .person-search-kicker {
+  color: #76582f !important;
+  opacity: 1 !important;
+}
+html body[data-shiki-page="index"] .hero-lead,
+html body[data-shiki-page="index"] .section-intro,
+html body[data-shiki-page="index"] .document-copy p,
+html body[data-shiki-page="index"] .news-list,
+html body[data-shiki-page="index"] .duty-grid p,
+html body[data-shiki-page="index"] .contact-box p {
+  color: #40372f !important;
+}
+html body[data-shiki-page="index"] .section {
+  background: #fffdf8 !important;
+  border-bottom: 1px solid #b9a27c !important;
+}
+html body[data-shiki-page="index"] .section:nth-of-type(even) {
+  background: #f1eadf !important;
+}
+html body[data-shiki-page="index"] .section-title {
+  border-color: #b9a27c !important;
+}
+html body[data-shiki-page="index"] .section-title h2,
+html body[data-shiki-page="index"] .section h3 {
+  color: #762e39 !important;
+}
+html body[data-shiki-page="index"] .section a {
+  color: #762e39 !important;
+  text-decoration-thickness: 1px !important;
+}
+html body[data-shiki-page="index"] .section a:hover {
+  color: #541c27 !important;
+}
+html body[data-shiki-page="index"] .section article,
+html body[data-shiki-page="index"] .notice-card,
+html body[data-shiki-page="index"] .archive-card,
+html body[data-shiki-page="index"] .service-card,
+html body[data-shiki-page="index"] .org-grid article,
+html body[data-shiki-page="index"] .shiki-department-registry > article {
+  border-color: #b9a27c !important;
+}
+
+/* 附属資料室の告知と法令帯も、文字と縁取りを一段濃くする。 */
+html body[data-shiki-page="index"] .law-banner,
+html body[data-shiki-page="index"] .agency-network {
+  color: #383129 !important;
+  border-color: #ad9468 !important;
+}
+html body[data-shiki-page="index"] .law-banner-label span,
+html body[data-shiki-page="index"] .agency-network-title {
+  color: #5d4a32 !important;
+}
+html body[data-shiki-page="index"] .law-banner-label strong,
+html body[data-shiki-page="index"] .law-banner a,
+html body[data-shiki-page="index"] .agency-network a {
+  color: #762e39 !important;
+  font-weight: 700 !important;
+}
+html body[data-shiki-page="index"] .law-banner a,
+html body[data-shiki-page="index"] .arg-teaser a {
+  border: 1px solid #98794e !important;
+}
+html body[data-shiki-page="index"] .arg-teaser h2 {
+  color: #762e39 !important;
+}
+html body[data-shiki-page="index"] .arg-teaser p,
+html body[data-shiki-page="index"] .arg-teaser .arg-eyebrow {
+  color: #40372f !important;
+}
+
+/* 季節の状態表示は臙脂を保ちつつ、内部の文字を十分に濃く。 */
+html body[data-shiki-page="index"] .status-light {
+  border: 1px solid #9b8158 !important;
+  background: #fffdf8 !important;
+  color: #302922 !important;
+}
+html body[data-shiki-page="index"] .status-light b,
+html body[data-shiki-page="index"] .status-light small,
+html body[data-shiki-page="index"] .status-light #last-updated {
+  color: #302922 !important;
+}
+
+/* 最終フッターを唯一のフッターとして採用。 */
+html body[data-shiki-page="index"] .shiki-v4-footer {
+  background: #eee6d9 !important;
+  background-color: #eee6d9 !important;
+  background-image: none !important;
+  color: #383129 !important;
+  border-top: 3px double #98794e !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-footer .motto,
+html body[data-shiki-page="index"] .shiki-v4-footer strong {
+  color: #762e39 !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-footer p,
+html body[data-shiki-page="index"] .shiki-v4-footer span,
+html body[data-shiki-page="index"] .shiki-v4-footer a {
+  color: #383129 !important;
+  text-shadow: none !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-footer a {
+  text-decoration: underline !important;
+  text-decoration-color: #98794e !important;
+  text-underline-offset: 3px !important;
+}
+
+@media (max-width: 760px) {
+  html body[data-shiki-page="index"] .shiki-v4-masthead .inner {
+    min-height: 44px !important;
+    padding: 5px 16px !important;
+    gap: 8px !important;
+  }
+  html body[data-shiki-page="index"] .shiki-v4-masthead .shiki-v4-date {
+    font-size: 9px !important;
+  }
+  html body[data-shiki-page="index"] .ip-search-launch {
+    min-height: 40px !important;
+    padding: 8px 10px !important;
+    font-size: 10px !important;
+  }
+  html body[data-shiki-page="index"] .site-header .header-inner {
+    gap: 8px !important;
+  }
+  html body[data-shiki-page="index"] #global-nav a {
+    min-height: 44px !important;
+    color: #302922 !important;
+  }
+}
