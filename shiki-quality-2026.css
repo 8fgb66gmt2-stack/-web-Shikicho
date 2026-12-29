@@ -1,0 +1,127 @@
+/* 四季廳公式情報網｜玲瓏浪漫・統一品質調整
+   Ivory / vermilion / antique gold / restrained botanical green
+   Final layer: visual consistency, readability, responsive polish. */
+:root{
+  --sq-paper:#fbf8f0;
+  --sq-paper-deep:#f0e6d5;
+  --sq-paper-soft:#fffdf8;
+  --sq-ink:#302b26;
+  --sq-muted:#6f665c;
+  --sq-red:#842b35;
+  --sq-red-deep:#68212c;
+  --sq-gold:#ad8a50;
+  --sq-gold-soft:#d5c19a;
+  --sq-green:#3e594b;
+  --sq-line:#d6c7ac;
+  --sq-shadow:0 14px 34px rgba(61,43,27,.075);
+}
+html{scroll-behavior:smooth;background:var(--sq-paper)}
+body{
+  color:var(--sq-ink)!important;
+  background:var(--sq-paper)!important;
+  font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif!important;
+  line-height:1.9;
+  text-rendering:optimizeLegibility;
+}
+::selection{background:#ead9c0;color:var(--sq-red-deep)}
+a{ text-underline-offset:4px }
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:2px solid var(--sq-red)!important;outline-offset:3px!important;
+}
+.content-width{width:min(1180px,calc(100% - 56px))!important;margin-inline:auto!important}
+.imperial-header{
+  background:#f0e6d5!important;color:var(--sq-ink)!important;
+  border-bottom:1px solid var(--sq-gold)!important;box-shadow:none!important;
+}
+.imperial-header a{color:var(--sq-red)!important}
+.imperial-header .current{color:var(--sq-red-deep)!important;border-color:var(--sq-red)!important}
+.site-header{
+  background:rgba(255,253,248,.97)!important;
+  border-bottom:1px solid var(--sq-line)!important;
+  box-shadow:0 5px 20px rgba(61,43,27,.045)!important;
+}
+.header-inner{max-width:1380px!important}
+.brand strong{color:var(--sq-red)!important;letter-spacing:.22em!important}
+.brand small{color:var(--sq-muted)!important}
+#global-nav a{color:#423a32!important}
+#global-nav a:hover{color:var(--sq-red)!important;background:#f5eddf!important}
+.law-banner{
+  background:linear-gradient(90deg,#f2e8d7,#faf5e9)!important;
+  border-bottom:1px solid var(--sq-line)!important;box-shadow:none!important;
+}
+.law-banner-label .mark{border-color:var(--sq-gold)!important;color:var(--sq-red)!important}
+.law-banner-label span{color:var(--sq-muted)!important}
+.law-banner-label strong{color:var(--sq-red)!important}
+.law-banner a{background:var(--sq-paper-soft)!important;color:var(--sq-red)!important;border-color:var(--sq-gold)!important}
+.hero{
+  background:
+    radial-gradient(ellipse at 78% 42%,rgba(173,138,80,.12),transparent 34%),
+    linear-gradient(110deg,#fffdf8 0%,#f7f0e3 68%,#efe3d0 100%)!important;
+  border-bottom:1px solid var(--sq-line)!important;
+}
+.hero:before{border-color:rgba(173,138,80,.3)!important}
+.hero h1{color:var(--sq-ink)!important}
+.hero h1 em{color:var(--sq-red)!important}
+.hero-lead{color:#554b41!important;border-color:var(--sq-red)!important}
+.hero .kicker,.hero-rule{color:#927343!important}
+.hero-watermark{color:var(--sq-red)!important;opacity:.045!important}
+.season-status{
+  background:linear-gradient(100deg,#742833,#8a3540 56%,#71303a)!important;
+  border-color:var(--sq-gold-soft)!important;
+}
+.season-status h2,.season-status .status-light b,.season-status .status-light small,
+.season-status #last-updated{color:#fffaf0!important}
+.section{
+  background:var(--sq-paper-soft)!important;
+  border-bottom:1px solid var(--sq-line)!important;
+}
+.section:nth-of-type(even){background:#f6efe3!important}
+.section-title{border-color:var(--sq-line)!important}
+.section-title>span,.section-title p{color:#987847!important}
+.section-title h2{color:var(--sq-red)!important}
+.section-title h2,.section h2,.section h3{font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif!important}
+.section p,.section li{color:#514940}
+.section a{color:var(--sq-red)!important}
+.section a:hover{color:var(--sq-red-deep)!important}
+.official-department-intro,.person-search-section,.security-teaser,
+.agency-note,.person-record,.archive-card,.notice-card,.service-card{
+  background:var(--sq-paper-soft)!important;
+  border-color:var(--sq-line)!important;
+  box-shadow:var(--sq-shadow)!important;
+}
+.official-department-intro{border-top-color:var(--sq-gold)!important}
+.official-department-intro strong,.person-search-section h2{color:var(--sq-red)!important}
+.org-node.chief{box-shadow:var(--sq-shadow)!important}
+.org-grid article,.shiki-department-registry>article{
+  border-color:var(--sq-line)!important;
+  background:linear-gradient(155deg,#fffdf8,#f5ecdc)!important;
+  box-shadow:0 7px 20px rgba(61,43,27,.045)!important;
+}
+.org-grid article>strong,.shiki-department-registry>article>strong{color:var(--sq-green)!important}
+.org-grid article>small,.shiki-department-registry>article>small{color:#554d44!important}
+.org-grid article:hover{box-shadow:var(--sq-shadow)!important}
+button,.button,.btn{
+  transition:background-color .18s ease,border-color .18s ease,color .18s ease,transform .18s ease!important;
+}
+input,select,textarea{
+  color:var(--sq-ink)!important;background:#fffdf8!important;border-color:#c7b797!important;
+}
+footer,.site-footer{
+  background:#eee4d4!important;color:#554b40!important;
+  border-top:3px double var(--sq-gold)!important;
+}
+footer a,.site-footer a{color:var(--sq-red)!important}
+@media(max-width:760px){
+  .content-width{width:calc(100% - 36px)!important}
+  .header-inner{min-height:82px!important}
+  .brand strong{font-size:27px!important;letter-spacing:.15em!important}
+  .hero{min-height:560px!important}
+  .hero-inner{width:calc(100% - 48px)!important;padding-top:110px!important}
+  .hero h1{font-size:clamp(48px,13vw,78px)!important}
+  .hero-lead{font-size:14px!important;padding-left:16px!important}
+  .section{padding-block:76px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
