@@ -963,3 +963,140 @@ html body[data-shiki-page="index"] .shiki-v4-footer a {
     color: #302922 !important;
   }
 }
+
+
+/* =========================================================
+   前回整理の補正：固有の情報帯・理念・見出しを復元
+   重複ではない四季廳固有の情報と意匠は残す。
+========================================================= */
+
+/* 創設理念：サイトの人格を示す重要な帯として復帰。 */
+html body[data-shiki-page="index"] .shiki-v4-motto {
+  display: block !important;
+  padding: 22px clamp(18px, 4vw, 58px) !important;
+  background: linear-gradient(90deg, #e9ddca, #fbf7ef 22%, #fbf7ef 78%, #e9ddca) !important;
+  border-bottom: 1px solid #ad9468 !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-motto .paper {
+  max-width: 1280px !important;
+  padding: 23px clamp(20px, 3.5vw, 44px) !important;
+  background: #fffdf8 !important;
+  border: 1px solid #ad9468 !important;
+  outline: 1px solid rgba(173,148,104,.35) !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 8px 22px rgba(50,38,25,.07) !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-motto .label {
+  color: #73552f !important;
+  font-weight: 700 !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-motto h2 {
+  color: #762e39 !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-motto p,
+html body[data-shiki-page="index"] .shiki-v4-motto li,
+html body[data-shiki-page="index"] .shiki-v4-motto b {
+  color: #383129 !important;
+}
+
+/* 登録番号帯：行政機關としての文書的な情報を残す。 */
+html body[data-shiki-page="index"] .portal-registry {
+  display: block !important;
+  background: #eee7db !important;
+  border-top: 1px solid #c4b08b !important;
+  border-bottom: 1px solid #ad9468 !important;
+  color: #383129 !important;
+}
+html body[data-shiki-page="index"] .portal-registry-inner {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 8px 18px !important;
+  padding: 10px 24px !important;
+}
+html body[data-shiki-page="index"] .portal-registry *,
+html body[data-shiki-page="index"] .portal-registry .registry-status {
+  color: #40372f !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+html body[data-shiki-page="index"] .portal-registry .registry-code {
+  color: #762e39 !important;
+  font-weight: 700 !important;
+}
+
+/* 文書見出し：サイト名を重ねず、機關番号と公開区分を含む表紙として復帰。 */
+html body[data-shiki-page="index"] .portal-document-head {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  gap: 20px !important;
+  margin: 0 !important;
+  padding: 25px clamp(22px, 4vw, 52px) !important;
+  background: linear-gradient(100deg, #e9ddca, #fffdf8 38%, #f3ecdf) !important;
+  border-bottom: 1px solid #ad9468 !important;
+  box-shadow: inset 0 -3px 0 rgba(173,148,104,.08) !important;
+}
+html body[data-shiki-page="index"] .portal-document-head .document-class {
+  color: #73552f !important;
+  font-weight: 700 !important;
+  letter-spacing: .14em !important;
+}
+html body[data-shiki-page="index"] .portal-document-head h1 {
+  color: #762e39 !important;
+  font-size: clamp(24px, 2.8vw, 34px) !important;
+  font-weight: 600 !important;
+}
+html body[data-shiki-page="index"] .portal-document-head p,
+html body[data-shiki-page="index"] .portal-document-head dt {
+  color: #51473e !important;
+}
+html body[data-shiki-page="index"] .portal-document-head dd {
+  color: #302922 !important;
+  font-weight: 700 !important;
+}
+html body[data-shiki-page="index"] .portal-document-head .document-meta {
+  border-left: 1px solid #ad9468 !important;
+}
+html body[data-shiki-page="index"] .portal-document-head .document-meta > div {
+  border-bottom: 1px solid #d3c4a7 !important;
+}
+
+@media (max-width: 760px) {
+  html body[data-shiki-page="index"] .shiki-v4-motto {
+    padding: 16px 14px !important;
+  }
+  html body[data-shiki-page="index"] .shiki-v4-motto .paper {
+    padding: 18px 16px !important;
+  }
+  html body[data-shiki-page="index"] .portal-document-head {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+    padding: 20px 18px !important;
+  }
+  html body[data-shiki-page="index"] .portal-document-head .document-meta {
+    border-left: 0 !important;
+    border-top: 1px solid #ad9468 !important;
+    padding-top: 10px !important;
+  }
+  html body[data-shiki-page="index"] .portal-registry-inner {
+    padding: 9px 16px !important;
+  }
+}
+
+/* ヒーローの二つの入口を復帰。官報と統合管制室は役割が異なる。 */
+html body[data-shiki-page="index"] .hero-actions a:first-child {
+  display: inline-flex !important;
+  min-height: 46px !important;
+  padding: 11px 18px !important;
+  background: #fffdf8 !important;
+  border: 1px solid #98794e !important;
+  color: #762e39 !important;
+  font-weight: 700 !important;
+}
+html body[data-shiki-page="index"] .hero-actions a:first-child:hover {
+  background: #f1e6e1 !important;
+  border-color: #762e39 !important;
+  color: #541c27 !important;
+}
