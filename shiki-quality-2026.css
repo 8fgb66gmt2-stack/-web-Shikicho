@@ -468,3 +468,228 @@ html body[data-shiki-page="index"]:has(#shiki-investigation.is-visible) .shiki-b
     animation: none !important;
   }
 }
+
+
+/* =========================================================
+   四季廳・濃色帯の最終整理
+   旧い濃緑／臙脂の面グラデーションを解除。
+   調査記録・リンク・各季節の機能は変更しない。
+========================================================= */
+html body[data-shiki-page="index"] .shiki-v4-masthead,
+html body[data-shiki-page="index"] .shiki-v4-masthead .inner {
+  background: #fbfaf6 !important;
+  background-color: #fbfaf6 !important;
+  background-image: none !important;
+  color: #343d39 !important;
+  border-color: #d9d5c9 !important;
+  box-shadow: none !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-masthead::before,
+html body[data-shiki-page="index"] .shiki-v4-masthead::after {
+  background: none !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  border-color: rgba(180,154,103,.3) !important;
+  color: rgba(139,65,75,.09) !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-masthead *,
+html body[data-shiki-page="index"] .shiki-v4-masthead .shiki-v4-title,
+html body[data-shiki-page="index"] .shiki-v4-masthead .shiki-v4-sub,
+html body[data-shiki-page="index"] .shiki-v4-masthead .shiki-v4-date {
+  color: #46534c !important;
+  text-shadow: none !important;
+}
+html body[data-shiki-page="index"] .shiki-v4-masthead .shiki-v4-kicker,
+html body[data-shiki-page="index"] .shiki-v4-masthead .shiki-v4-title span,
+html body[data-shiki-page="index"] .shiki-v4-masthead .shiki-v4-date strong {
+  color: #8b414b !important;
+}
+
+/* 法令告知帯 */
+html body[data-shiki-page="index"] .law-banner,
+html body[data-shiki-page="index"] .law-banner-inner {
+  background: #f2eee5 !important;
+  background-color: #f2eee5 !important;
+  background-image: none !important;
+  color: #46534c !important;
+  border-color: #d9d5c9 !important;
+  box-shadow: none !important;
+}
+html body[data-shiki-page="index"] .law-banner-label *,
+html body[data-shiki-page="index"] .law-banner a {
+  color: #59615b !important;
+  text-shadow: none !important;
+}
+html body[data-shiki-page="index"] .law-banner-label .mark {
+  color: #8b414b !important;
+  background: #fffefa !important;
+  border-color: #b49a67 !important;
+}
+html body[data-shiki-page="index"] .law-banner a {
+  background: #fffefa !important;
+  border: 1px solid #b49a67 !important;
+}
+html body[data-shiki-page="index"] .law-banner a:hover {
+  background: #f5e9e8 !important;
+  color: #8b414b !important;
+}
+
+/* 本廳舍の登録番号帯 */
+html body[data-shiki-page="index"] .portal-registry {
+  background: #eeeae1 !important;
+  background-color: #eeeae1 !important;
+  background-image: none !important;
+  color: #59615b !important;
+  border-color: #d9d5c9 !important;
+  box-shadow: none !important;
+}
+html body[data-shiki-page="index"] .portal-registry *,
+html body[data-shiki-page="index"] .portal-registry .registry-code,
+html body[data-shiki-page="index"] .portal-registry .registry-status {
+  color: #59615b !important;
+  text-shadow: none !important;
+}
+html body[data-shiki-page="index"] .portal-registry .registry-code {
+  color: #8b414b !important;
+}
+
+/* 附属資料室への案内。案内内容は維持し、ARG風の暗い演出だけを撤去。 */
+html body[data-shiki-page="index"] .arg-teaser,
+html body[data-shiki-page="index"] .arg-teaser .content-width {
+  background: #f2eee5 !important;
+  background-color: #f2eee5 !important;
+  background-image: none !important;
+  color: #46534c !important;
+  border-color: #d9d5c9 !important;
+  box-shadow: none !important;
+}
+html body[data-shiki-page="index"] .arg-teaser h2,
+html body[data-shiki-page="index"] .arg-teaser p,
+html body[data-shiki-page="index"] .arg-teaser .arg-eyebrow {
+  color: #59615b !important;
+  text-shadow: none !important;
+}
+html body[data-shiki-page="index"] .arg-teaser .arg-teaser-mark {
+  background: #fffefa !important;
+  color: #8b414b !important;
+  border-color: #b49a67 !important;
+}
+html body[data-shiki-page="index"] .arg-teaser a {
+  background: #fffefa !important;
+  color: #7d3540 !important;
+  border: 1px solid #b49a67 !important;
+}
+html body[data-shiki-page="index"] .arg-teaser a:hover {
+  background: #f5e9e8 !important;
+}
+
+/* 四柱紹介の選択状態 */
+html body[data-shiki-page="index"] .god-tab.active,
+html body[data-shiki-page="index"] .god-tab.active.spring,
+html body[data-shiki-page="index"] .god-tab.active.summer,
+html body[data-shiki-page="index"] .god-tab.active.autumn,
+html body[data-shiki-page="index"] .god-tab.active.winter {
+  background: #eee8dc !important;
+  background-image: none !important;
+  color: #7d3540 !important;
+  border-color: #b49a67 !important;
+  box-shadow: inset 0 -2px 0 #b49a67 !important;
+  text-shadow: none !important;
+}
+
+/* 組織図の長官席と紹介欄 */
+html body[data-shiki-page="index"] .official-department-intro > aside,
+html body[data-shiki-page="index"] .official-department-intro > aside * {
+  background: #f2eee5 !important;
+  background-image: none !important;
+  color: #59615b !important;
+  border-color: #d9d5c9 !important;
+  text-shadow: none !important;
+}
+html body[data-shiki-page="index"] .official-department-intro > aside b,
+html body[data-shiki-page="index"] .official-department-intro > aside strong {
+  color: #7d3540 !important;
+}
+html body[data-shiki-page="index"] .org-node.chief,
+html body[data-shiki-page="index"] .org-node.chief * {
+  background: #eee8dc !important;
+  background-image: none !important;
+  color: #46534c !important;
+  border-color: #b49a67 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+html body[data-shiki-page="index"] .org-node.chief > strong,
+html body[data-shiki-page="index"] .org-node.chief > span {
+  color: #7d3540 !important;
+}
+
+/* 八方回廊の中央印章。リンク群は既存のまま残す。 */
+html body[data-shiki-page="index"] .ia-core,
+html body[data-shiki-page="index"] .ia-core * {
+  background: #eee8dc !important;
+  background-image: none !important;
+  color: #46534c !important;
+  border-color: #b49a67 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+html body[data-shiki-page="index"] .ia-core strong,
+html body[data-shiki-page="index"] .ia-core small {
+  color: #7d3540 !important;
+}
+
+/* フッター */
+html body[data-shiki-page="index"] .site-footer,
+html body[data-shiki-page="index"] .shiki-v4-footer,
+html body[data-shiki-page="index"] footer {
+  background: #eeeae1 !important;
+  background-color: #eeeae1 !important;
+  background-image: none !important;
+  color: #59615b !important;
+  border-color: #d9d5c9 !important;
+  box-shadow: none !important;
+}
+html body[data-shiki-page="index"] .site-footer *,
+html body[data-shiki-page="index"] .shiki-v4-footer *,
+html body[data-shiki-page="index"] footer * {
+  color: #59615b !important;
+  text-shadow: none !important;
+}
+html body[data-shiki-page="index"] .site-footer a,
+html body[data-shiki-page="index"] .shiki-v4-footer a,
+html body[data-shiki-page="index"] footer a {
+  color: #8b414b !important;
+}
+
+/* 小さな状態表示も深緑で囲まず、淡い紙色に揃える。 */
+html body[data-shiki-page="index"] .status-light,
+html body[data-shiki-page="index"] .season-status .status-light {
+  background: #fffefa !important;
+  background-image: none !important;
+  color: #59615b !important;
+  border-color: #d9d5c9 !important;
+  box-shadow: none !important;
+}
+html body[data-shiki-page="index"] .status-light b {
+  color: #7d3540 !important;
+}
+
+@media (max-width: 760px) {
+  html body[data-shiki-page="index"] .shiki-v4-masthead .inner {
+    min-height: unset !important;
+    padding: 18px 18px !important;
+  }
+  html body[data-shiki-page="index"] .portal-registry-inner {
+    flex-wrap: wrap !important;
+    gap: 7px 12px !important;
+  }
+  html body[data-shiki-page="index"] .arg-teaser .content-width {
+    grid-template-columns: 42px minmax(0, 1fr) !important;
+  }
+  html body[data-shiki-page="index"] .arg-teaser a {
+    grid-column: 1 / -1 !important;
+    justify-self: start !important;
+    min-height: 44px !important;
+  }
+}
